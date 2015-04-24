@@ -1,0 +1,12 @@
+	Datapath x = new Datapath();
+		Register r1 = new Register("100", 32);
+		Register r2 = new Register("111", 32);
+		x.datamem.memory[0] = r1;
+		Register test = new Register("10001101000010100000000000000000", 32);
+		x.instmem.add(test);
+		Register test1 = new Register("00000001011011000110000000000010", 32);
+		x.instmem.add(test1);
+		r1 = new Register("111", 32);
+		r2 = new Register("111", 32);
+		x.regfile.registers[11] = r1;
+		x.regfile.registers[12] = r2;
